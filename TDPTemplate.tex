@@ -160,7 +160,7 @@ Our reviewers are far more interested in knowing how your robot manages to solve
 
 \subsection{Avoid describing your robot}
 Unless your research revolves around hardware design and implementation (e.g.~mechanical schematics, control, low-cost solutions), it is better to omit this section.
-Detailed software and hardware descriptions can be provided in the appendix, for which there is no page limit.
+Summarize the robot's software and hardware in the annex.
 
 \subsection{Avoid explaining ROS}
 With over 90\% usage in RoboCup@Home, it can be assumed that all reviewers are familiar with ROS.
@@ -182,7 +182,7 @@ Although all reviewers are fluent English readers (even sometimes native speaker
 This situation may lead to ambiguities and misunderstandings which could reduce the submitter's score, reducing the chances of qualifying.
 
 \section{TDP Annex}
-The TDP's Robot Description Annex is an appendix of arbitrary length that must be attached at the end of the TDP and summarize the robot's software and hardware technical specifications.
+A mandatory annex must be appended after the references. The annex must not exceed 2 pages. One page is strongly encouraged.
 
 The purpose of the annex is to provide an overview on how the robot operates.
 This has several purposes.
@@ -191,11 +191,11 @@ Second, it helps experienced teams to find alternatives to their solutions when 
 Third, it serves as a quick reference guide for new teams while preparing their robots.
 Finally, it helps the Technical Committee to keep the rulebook's specifications within the reach.
 
-The annex must contain the following information:
+The annex must contain all of the following:
 
 \begin{itemize}
-	\item Photo(s) of the robot
-	\item Brief, compact description of the robot's hardware.
+	\item A photo of the robot.
+	\item A compact description of the robot hardware.
 	\begin{itemize}
 		\item Robot's dimensions and weight.
 		\item Traction type (base, e.g.~differential pair, omnidirectional, synchro-drive).
@@ -209,7 +209,7 @@ The annex must contain the following information:
 		\item Number and type of other sensors.
 		\item Number and type of other actuators.
 	\end{itemize}
-	\item Brief, compact description of the robot's software (including commercial products, freeware, Open Source, etc.).
+	\item A compact list of all third-party software used (e.g.~MoveIt, YOLO). Home-made software solutions should be marked with an asterisk (*).
 	\begin{itemize}
 		\item Audio filtering
 		\item Automated speech recognition
@@ -222,10 +222,12 @@ The annex must contain the following information:
 		\item Pose/Gesture recognition
 		\item Sound source localization
 	\end{itemize}
-	\item List of all external computing devices and the software running on them.
-	\item List of all cloud computing resources intended to be used.
-	\item Brief, compact description of all external devices (e.g.~smart home devices, transceivers, helper robots, etc.).
+	\item A compact description of all external computing devices if any are used.
 \end{itemize}
+
+An annex that is missing entirely, or that omits any of the four required elements, results in rejection.
+
+If applicable, also list cloud computing resources and briefly describe other external devices (e.g.~smart home devices, transceivers, helper robots, etc.).
 
 See the \hyperref[sec:annex-OPL]{annex example} at the end of this document.
 
