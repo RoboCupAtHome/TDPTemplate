@@ -17,8 +17,6 @@
 % NB: the document class 'llncs' has its own and detailed documentation, see
 % ftp://ftp.springer.de/data/pubftp/pub/tex/latex/llncs/latex2e/llncsdoc.pdf
 %
-% Remark: Last page with specs won't be included in Camera ready TDP's.
-%
 % CHKTEX-FILE 8
 % CHKTEX-FILE 13
 %
@@ -49,7 +47,6 @@
 \usepackage{csquotes}
 \usepackage{fancyhdr}
 \usepackage{graphicx}
-\usepackage{lastpage}
 \usepackage[all]{nowidow}
 \usepackage[inline]{enumitem}
 \usepackage[usenames,dvipsnames]{xcolor}
@@ -61,6 +58,7 @@
 
 \usepackage{lipsum}
 \input{macros}
+\setlength{\emergencystretch}{2em} % Avoid line overflow around RoboCup@Home.
 
 
 
@@ -72,7 +70,7 @@
 % Title
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\title{SkyNet 2023 Team Description Paper}
+\title{SkyNet 2027 Team Description Paper}
 
 \author{Main-author \and Co-author \and Team Members}
 \authorrunning{Main-author et al.}
@@ -96,10 +94,8 @@ Open Platform League \\
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \begin{abstract}
-The present document serves as template for the 2023 Team Description Papers to be submitted for qualification in the 2023 RoboCup@Home international competition to be held in Bordeaux, France.
-
+The present document serves as template for the 2027 Team Description Papers to be submitted for qualification in the 2027 RoboCup@Home international competition to be held in Nuremberg, Germany.
 We strongly recommend abstracts to be limited to 250 words, and follow the three-paragraph rule: introduction and relevance, approach, and contributions. This will help your readers to get a better understanding of what you're about to present.
-
 Your abstract must state your main research line and your scientific achievements of this year, namely which problems have been solved and where the research group focus is directed.
 Summarize your achievements and why the conducted research is relevant in robotics.
 Additionally, you may address your approach to the problem solution and which results do you expect to obtain.
@@ -109,13 +105,13 @@ Additionally, you may address your approach to the problem solution and which re
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Introduction}
-The present document is a template for the Team Description Paper to be submitted for qualification in the 2023 RoboCup@Home international competition to be held in Bordeaux, France.
+The present document is a template for the Team Description Paper to be submitted for qualification in the 2027 RoboCup@Home international competition to be held in Nuremberg, Germany.
 
 A Team Description Paper (hereinafter referred as TDP) is an 8-pages long scientific paper, detailing information on the technical and scientific approach of the team's research.
 An updated version of this template can be download from {\small\url{https://github.com/RoboCupAtHome/TDPTemplate}}.
 Contributions to enhancing this template (e.g.~typos, grammatical errors, etc.) are always welcome either as issues or pull requests.
 
-\textbf{Copyright note:} All TDPs sent for qualification are made publicly available in the \href{https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki}{RoboCup@Home Wiki} for further reference.
+\textbf{Copyright note:} All TDPs sent for qualification may be made publicly available in the \href{https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki}{RoboCup@Home Wiki} for further reference.
 On submitting, teams implicitly grant permission to RoboCup@Home and the RoboCup Federation to copy, distribute, upload, publish, and use the manuscript to promote the event and the league at convenience.
 
 \section{TDP contents}
@@ -124,8 +120,6 @@ While writing the TDP, focus on your current research, clearly stating all scien
 The Team Description Paper shall use the \textit{Springer LNAI format}\footnotemark~used in the RoboCup Symposium submissions, and has a hard limit of 8 pages without altering margins or spacing (including references but excluding the annex).
 Please notice that changes to the margins, space between paragraphs, and font size are not allowed (such TDP will be rejected). We suggest to leave the hardware and software description for the end of the paper in the annex.\footnotetext{\url{http://www.springer.com/computer/lncs?SGWID=0-164-6-793341-0}}
 
-\textbf{Important Notice:} Attaching to the requested format is important for the camera ready version of the TDPs can be included in the memories of the competition.
-
 \noindent The TDP must contain the following information:
 
 \begin{itemize}
@@ -133,6 +127,10 @@ Please notice that changes to the margins, space between paragraphs, and font si
 	\item Innovative technology and scientific contribution
 	\item Focus of research/research interests
 	\item Re-usability of the system for other research groups
+	\begin{itemize}
+		\item Please specify when your research is being used by other teams or research groups.
+		\item Please specify when you are using software from other teams.
+	\end{itemize}
 	\item Applicability of the robot in the real world
 \end{itemize}
 
@@ -160,7 +158,7 @@ Our reviewers are far more interested in knowing how your robot manages to solve
 
 \subsection{Avoid describing your robot}
 Unless your research revolves around hardware design and implementation (e.g.~mechanical schematics, control, low-cost solutions), it is better to omit this section.
-Detailed software and hardware descriptions can be provided in the appendix, for which there is no page limit.
+Summarize the robot's software and hardware in the annex.
 
 \subsection{Avoid explaining ROS}
 With over 90\% usage in RoboCup@Home, it can be assumed that all reviewers are familiar with ROS.
@@ -182,7 +180,7 @@ Although all reviewers are fluent English readers (even sometimes native speaker
 This situation may lead to ambiguities and misunderstandings which could reduce the submitter's score, reducing the chances of qualifying.
 
 \section{TDP Annex}
-The TDP's Robot Description Annex is an appendix of arbitrary length that must be attached at the end of the TDP and summarize the robot's software and hardware technical specifications.
+A mandatory annex must be appended after the references. The annex must not exceed 2 pages. One page is strongly encouraged.
 
 The purpose of the annex is to provide an overview on how the robot operates.
 This has several purposes.
@@ -191,11 +189,11 @@ Second, it helps experienced teams to find alternatives to their solutions when 
 Third, it serves as a quick reference guide for new teams while preparing their robots.
 Finally, it helps the Technical Committee to keep the rulebook's specifications within the reach.
 
-The annex must contain the following information:
+The annex must contain all of the following:
 
 \begin{itemize}
-	\item Photo(s) of the robot
-	\item Brief, compact description of the robot's hardware.
+	\item A photo of the robot.
+	\item A compact description of the robot hardware.
 	\begin{itemize}
 		\item Robot's dimensions and weight.
 		\item Traction type (base, e.g.~differential pair, omnidirectional, synchro-drive).
@@ -209,7 +207,7 @@ The annex must contain the following information:
 		\item Number and type of other sensors.
 		\item Number and type of other actuators.
 	\end{itemize}
-	\item Brief, compact description of the robot's software (including commercial products, freeware, Open Source, etc.).
+	\item A compact list of all third-party software used (e.g.~MoveIt, YOLO). Home-made software solutions should be marked with an asterisk (*).
 	\begin{itemize}
 		\item Audio filtering
 		\item Automated speech recognition
@@ -222,10 +220,14 @@ The annex must contain the following information:
 		\item Pose/Gesture recognition
 		\item Sound source localization
 	\end{itemize}
-	\item List of all external computing devices and the software running on them.
-	\item List of all cloud computing resources intended to be used.
-	\item Brief, compact description of all external devices (e.g.~smart home devices, transceivers, helper robots, etc.).
+	\item A compact description of all external computing devices if any are used.
 \end{itemize}
+
+An annex that is missing entirely, or that omits any of the four required elements, results in rejection.
+
+If applicable, also list cloud computing resources and briefly describe other external devices (e.g.~smart home devices, transceivers, helper robots, etc.).
+
+The robot(s) shown in the video must match the robot(s) described in the TDP. Submissions where the video clearly depicts exclusively a different robot are rejected. Teams are allowed to show complex tasks with an older robot, but should demonstrate at least ``robot inspection'' criteria with the new robot.
 
 See the \hyperref[sec:annex-OPL]{annex example} at the end of this document.
 
