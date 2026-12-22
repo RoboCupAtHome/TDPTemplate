@@ -6,7 +6,7 @@
 
 A Team Description Paper (hereinafter referred as TDP) is an 8-pages long scientific paper, detailing information on the technical and scientific approach of the team's research.
 
-TDPs shall use the [*Springer LNAI format*](http://www.springer.com/computer/lncs?SGWID=0-164-6-793341-0) used in the RoboCup Symposium submissions, and has a hard limit of 8 pages including references.
+TDPs shall use the [*Springer LNAI format*](https://link.springer.com/series/558/information-for-authors-and-editors) used in the RoboCup Symposium submissions, and has a hard limit of 8 pages including references.
 
 [![Year](https://img.shields.io/badge/Year-2027-brightgreen.svg)](https://github.com/RoboCupAtHome/RuleBook)
 [![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
