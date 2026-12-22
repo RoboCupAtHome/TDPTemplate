@@ -23,11 +23,49 @@ The bash instructions below will install all prerrequisites in an Ubuntu-based s
 sudo apt-get install texlive-full rubber build-essential
 ```
 
-## Clone
+## TDP submission checklist
 
-Clone this repo to your local machine using https://github.com/RoboCupAtHome/TDPTemplate.git
+Check the requirements in Section 1.1 of the official [Submission & Review Criteria](https://athome.robocup.org/rules/submission-review-criteria/) and the TDP instructions in the [2027 Call for Participation](https://athome.robocup.org/call-for-participation-robocuphome-2027/).
 
-```bash
-git clone https://github.com/RoboCupAtHome/TDPTemplate.git
-```
+- [ ] **H-P1 — Submission deadline**
 
+  TDP must be submitted via the official submission system before the stated deadline.
+
+- [ ] **H-P2 — File format**
+
+  TDP must be submitted as a single PDF file. Other formats (Word, LaTeX source, etc.) are not accepted.
+
+- [ ] **H-P3 — Template compliance**
+
+  TDP must use the official RoboCup LNCS/Springer template without modification to fonts, margins, column layout, or heading styles. (e.g. <https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines>, <https://www.overleaf.com/latex/templates/springer-lecture-notes-in-computer-science/kzwwpvhwnvfj#.WuA4JS5uZpi> )
+
+- [ ] **H-P4 — Page limit (main body)**
+
+  The main body of the TDP must not exceed 8 pages, including all figures, tables, and references. The annex does not count toward this limit but must be appended after the references. Submissions where the main body exceeds 8 pages are rejected.
+
+- [ ] **H-P5 — Language**
+
+  TDP must be written entirely in English.
+
+- [ ] **H-P6 — Team identification**
+
+  TDP must state the full team name, institution(s), league, and at least one contact email address.
+
+- [ ] **H-P7 — No anonymization**
+
+  TDP must not be anonymized. Team identity must be clearly stated.
+
+- [ ] **H-P8 — Annex required**
+
+  A mandatory annex must be appended after the references. The annex must contain all of the following:
+
+  1. a photo of the robot,
+  2. a compact list of all third-party software used (e.g. MoveIt, YOLO),
+  3. a compact description of all external computing devices if any are used,
+  4. a compact description of the robot hardware.
+
+  Home-made software solutions should be marked with an asterisk (*). An annex that is missing entirely, or that omits any of the four required elements, results in rejection. The annex must not exceed 2 pages. One page is strongly encouraged.
+
+- [ ] **H-P9 — Produced for this year’s submission**
+
+  The TDP must be written specifically for this year’s RoboCup qualification. The RoboCup or @Home should be mentioned in at least one of the following locations: the title page, the header, the abstract, the introduction or the annex.
